@@ -1,0 +1,7 @@
+Artificial Intelligence
+
+Artificial intelligence, or AI, is a field of computer science focused on building systems that can perform tasks that usually require human intelligence. These tasks include understanding language, recognizing images, making predictions, and solving problems.
+
+Machine learning is a branch of AI. A machine learning system learns patterns from data and uses those patterns to make predictions or decisions. Deep learning is a type of machine learning that uses multi-layer neural networks. It is commonly used in speech recognition, image analysis, and natural language processing.
+
+Generative AI creates new content such as text, images, and code. A large language model can answer questions and generate text, but it may not know the latest or private information. Retrieval-Augmented Generation, or RAG, combines information retrieval with text generation. A RAG system searches a knowledge base for relevant documents and gives them to a language model as context for its answer.

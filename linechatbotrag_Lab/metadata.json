@@ -1,0 +1,67 @@
+[
+    {
+        "source": "ai.txt",
+        "chunk_id": 0,
+        "text": "Artificial Intelligence\n\nArtificial intelligence, or AI, is a field of computer science focused on building systems that can perform tasks that usually require human intelligence. These tasks include understanding language, recognizing images, making predictions, and solving problems.\n\nMachine learn"
+    },
+    {
+        "source": "ai.txt",
+        "chunk_id": 1,
+        "text": " predictions, and solving problems.\n\nMachine learning is a branch of AI. A machine learning system learns patterns from data and uses those patterns to make predictions or decisions. Deep learning is a type of machine learning that uses multi-layer neural networks. It is commonly used in speech reco"
+    },
+    {
+        "source": "ai.txt",
+        "chunk_id": 2,
+        "text": "eural networks. It is commonly used in speech recognition, image analysis, and natural language processing.\n\nGenerative AI creates new content such as text, images, and code. A large language model can answer questions and generate text, but it may not know the latest or private information. Retriev"
+    },
+    {
+        "source": "ai.txt",
+        "chunk_id": 3,
+        "text": "ot know the latest or private information. Retrieval-Augmented Generation, or RAG, combines information retrieval with text generation. A RAG system searches a knowledge base for relevant documents and gives them to a language model as context for its answer."
+    },
+    {
+        "source": "cloud.txt",
+        "chunk_id": 0,
+        "text": "Cloud Computing\n\nCloud computing provides computing resources over the internet. These resources include virtual machines, storage, databases, networking, and software. Instead of purchasing and maintaining all hardware locally, an organization can obtain resources from a cloud provider when needed."
+    },
+    {
+        "source": "cloud.txt",
+        "chunk_id": 1,
+        "text": "btain resources from a cloud provider when needed.\n\nCloud services are commonly grouped into three models. Infrastructure as a Service, or IaaS, provides virtual machines, networks, and storage. Platform as a Service, or PaaS, provides a managed environment for developing and running applications. S"
+    },
+    {
+        "source": "cloud.txt",
+        "chunk_id": 2,
+        "text": "ronment for developing and running applications. Software as a Service, or SaaS, provides ready-to-use applications over the internet.\n\nCloud deployments can be public, private, or hybrid. Public cloud services are shared by many customers, while a private cloud is dedicated to one organization. A h"
+    },
+    {
+        "source": "cloud.txt",
+        "chunk_id": 3,
+        "text": "rivate cloud is dedicated to one organization. A hybrid cloud combines public cloud resources with private infrastructure. Cloud computing can improve scalability and reduce the need to manage physical hardware, but organizations still need to configure access, protect data, and control costs."
+    },
+    {
+        "source": "security.txt",
+        "chunk_id": 0,
+        "text": "Cybersecurity\n\nCybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access, damage, or disruption. The CIA triad describes three important security goals: confidentiality, integrity, and availability. Confidentiality protects information from unau"
+    },
+    {
+        "source": "security.txt",
+        "chunk_id": 1,
+        "text": "ty. Confidentiality protects information from unauthorized users. Integrity helps ensure that information remains accurate. Availability ensures that systems and data can be accessed when needed.\n\nIdentity and access management helps control who can use a system and what they are allowed to do. Mult"
+    },
+    {
+        "source": "security.txt",
+        "chunk_id": 2,
+        "text": "use a system and what they are allowed to do. Multi-factor authentication requires more than one form of verification, such as a password and a code from an authenticator app. The principle of least privilege gives each user or application only the permissions required to perform its work.\n\nCommon c"
+    },
+    {
+        "source": "security.txt",
+        "chunk_id": 3,
+        "text": "ermissions required to perform its work.\n\nCommon cybersecurity threats include phishing, malware, ransomware, and stolen passwords. Organizations can reduce risk by installing security updates, using encryption, monitoring system activity, and training users to recognize suspicious messages. Regular"
+    },
+    {
+        "source": "security.txt",
+        "chunk_id": 4,
+        "text": "ng users to recognize suspicious messages. Regular backups help restore important data after accidental deletion or a ransomware attack."
+    }
+]

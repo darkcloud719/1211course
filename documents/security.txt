@@ -1,0 +1,7 @@
+Cybersecurity
+
+Cybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access, damage, or disruption. The CIA triad describes three important security goals: confidentiality, integrity, and availability. Confidentiality protects information from unauthorized users. Integrity helps ensure that information remains accurate. Availability ensures that systems and data can be accessed when needed.
+
+Identity and access management helps control who can use a system and what they are allowed to do. Multi-factor authentication requires more than one form of verification, such as a password and a code from an authenticator app. The principle of least privilege gives each user or application only the permissions required to perform its work.
+
+Common cybersecurity threats include phishing, malware, ransomware, and stolen passwords. Organizations can reduce risk by installing security updates, using encryption, monitoring system activity, and training users to recognize suspicious messages. Regular backups help restore important data after accidental deletion or a ransomware attack.
